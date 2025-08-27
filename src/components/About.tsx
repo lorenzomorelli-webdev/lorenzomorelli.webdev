@@ -10,29 +10,29 @@ export default function About() {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="text-4xl md:text-5xl font-bold mb-12 text-center"
+          className="font-display text-4xl md:text-5xl font-bold mb-12 text-center"
         >
-          Chi sono
+          About Me
         </motion.h2>
-        
+
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="text-lg text-gray-300 leading-relaxed space-y-6"
+          className="text-lg text-gray-700 leading-relaxed space-y-6"
         >
           <p>
-            Sono un Frontend Engineer con un background da ingegnere e una passione per lo sviluppo web moderno. 
-            Con 2 anni di esperienza nel web development e 1 anno come SaaS developer, mi specializzo nella 
-            creazione di interfacce utente moderne e performanti.
+            I am a Frontend Engineer with an engineering background and a passion for modern web development.
+            With 2 years of experience in web development and 1 year as a SaaS developer, I specialize in
+            creating modern and high-performance user interfaces.
           </p>
-          
+
           <p>
-            La mia esperienza spazia da React e Next.js alle tecnologie più avanzate come WebGL e grafica 3D. 
-            Amo esplorare nuove tecnologie e creare esperienze digitali coinvolgenti che uniscono funzionalità 
-            e design.
+            My experience ranges from React and Next.js to more advanced technologies like WebGL and 3D graphics.
+            I love exploring new technologies and creating engaging digital experiences that combine functionality
+            and design.
           </p>
-          
+
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12">
             {['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'WebGL', 'Node.js', 'Git'].map((skill, index) => (
               <motion.div
@@ -40,7 +40,7 @@ export default function About() {
                 initial={{ opacity: 0, scale: 0.8 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.4, delay: index * 0.1 }}
-                className="bg-gray-800 rounded-lg p-3 text-center text-sm font-medium"
+                className="bg-gray-200 text-gray-800 rounded-lg p-3 text-center text-sm font-medium"
               >
                 {skill}
               </motion.div>

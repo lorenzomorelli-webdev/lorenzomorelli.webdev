@@ -1,20 +1,21 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Roboto } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const roboto = Roboto({
+  variable: "--font-roboto",
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const bebasNeue = localFont({
+  src: '../../public/fonts/BebasNeue-Regular.ttf',
+  variable: '--font-bebas-neue',
 });
 
 export const metadata: Metadata = {
   title: "Lorenzo Morelli - Frontend Engineer",
-  description: "Portfolio di Lorenzo Morelli - Frontend Engineer con esperienza in React, Next.js e sviluppo web moderno",
+  description: "Portfolio of Lorenzo Morelli - Frontend Engineer with experience in React, Next.js and modern web development",
 };
 
 export default function RootLayout({
@@ -23,9 +24,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="it">
+    <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-black text-white`}
+        className={`${roboto.variable} ${bebasNeue.variable} antialiased !font-roboto`}
       >
         {children}
       </body>
